@@ -1,0 +1,31 @@
+[24-Sep-2020 02:15:35 CST6CDT] PHP Parse error:  syntax error, unexpected end of file in /home/customer/www/verifydoc.idmerit.com/public_html/inc/helper.php on line 694
+[16-Jun-2021 07:45:12 UTC] PHP Fatal error:  Uncaught Error: Class 'Google_Client' not found in /home/customer/www/verifydoc.idmerit.com/public_html/mastersheet.php:22
+Stack trace:
+#0 /home/customer/www/verifydoc.idmerit.com/public_html/mastersheet.php(110): getClient()
+#1 {main}
+  thrown in /home/customer/www/verifydoc.idmerit.com/public_html/mastersheet.php on line 22
+[14-Jul-2021 06:24:37 UTC] PHP Fatal error:  Uncaught Error: Class 'Google_Client' not found in /home/customer/www/verifydoc.idmerit.com/public_html/mastersheet.php:23
+Stack trace:
+#0 /home/customer/www/verifydoc.idmerit.com/public_html/mastersheet.php(85): getClient()
+#1 {main}
+  thrown in /home/customer/www/verifydoc.idmerit.com/public_html/mastersheet.php on line 23
+[14-Jul-2021 06:31:35 UTC] PHP Fatal error:  Uncaught Error: Class 'Google_Client' not found in /home/customer/www/verifydoc.idmerit.com/public_html/mastersheet.php:23
+Stack trace:
+#0 /home/customer/www/verifydoc.idmerit.com/public_html/mastersheet.php(85): getClient()
+#1 {main}
+  thrown in /home/customer/www/verifydoc.idmerit.com/public_html/mastersheet.php on line 23
+[18-Aug-2021 14:33:29 UTC] PHP Fatal error:  Uncaught Error: Object of class stdClass could not be converted to string in /home/customer/www/verifydoc.idmerit.com/public_html/amlDev.php:10
+Stack trace:
+#0 /home/customer/www/verifydoc.idmerit.com/public_html/amlDev.php(10): curl_setopt_array(Resource id #5, Array)
+#1 {main}
+  thrown in /home/customer/www/verifydoc.idmerit.com/public_html/amlDev.php on line 10
+[18-Aug-2021 14:34:33 UTC] PHP Fatal error:  Uncaught Error: Object of class stdClass could not be converted to string in /home/customer/www/verifydoc.idmerit.com/public_html/amlDev.php:10
+Stack trace:
+#0 /home/customer/www/verifydoc.idmerit.com/public_html/amlDev.php(10): curl_setopt_array(Resource id #5, Array)
+#1 {main}
+  thrown in /home/customer/www/verifydoc.idmerit.com/public_html/amlDev.php on line 10
+[18-Aug-2021 14:40:00 UTC] PHP Fatal error:  Uncaught Error: Object of class stdClass could not be converted to string in /home/customer/www/verifydoc.idmerit.com/public_html/amlDev.php:10
+Stack trace:
+#0 /home/customer/www/verifydoc.idmerit.com/public_html/amlDev.php(10): curl_setopt_array(Resource id #5, Array)
+#1 {main}
+  thrown in /home/customer/www/verifydoc.idmerit.com/public_html/amlDev.php on line 10

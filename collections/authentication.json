@@ -1,0 +1,99 @@
+{
+    "name": "Authentication",
+    "item": [
+    {
+        "name": "Authentication",
+        "request":
+        {
+            "method": "POST",
+            "header": [],
+            "body":
+            {
+                "mode": "urlencoded",
+                "urlencoded": [
+                    {
+                        "key": "username",
+                        "value": "your UserName",
+                        "type": "text",
+                        "description": "// mandatory"
+                    },
+                    {
+                        "key": "password",
+                        "value": "your Password",
+                        "type": "text",
+                        "description": "// mandatory"
+                    }
+                ]
+            },
+            "url": "http://www.verifydoc.idmerit.com/collections/authentication.json"
+        },
+        "response": [
+        {
+            "name": "Authentication Successful",
+            "originalRequest":
+            {
+                "method": "POST",
+                "header": [
+                {
+                    "key": "Content-Type",
+                    "value": "application/x-www-form-urlencoded"
+                }],
+                "body":
+                {
+                    "mode": "urlencoded",
+                    "urlencoded": [
+                        {
+                            "key": "username",
+                            "value": "your UserName",
+                            "type": "text"
+                        },
+                        {
+                            "key": "password",
+                            "value": "your Password",
+                            "type": "text"
+                        }
+                    ]
+                },
+                "url": "http://www.verifydoc.idmerit.com/collections/authentication.json"
+            },
+            "status": "OK",
+            "code": 200,
+            "_postman_previewlanguage": "json",
+            "header": [
+            {
+                "key": "Content-Type",
+                "value": "application/json; charset=utf-8",
+                "name": "Content-Type",
+                "description": "The mime type of this content"
+            }],
+            "cookie": [],
+            "body": "{\"result\":true,\"status\":200,\"issued\":\"2020-07-24T06:40:00.933285Z\",\"expires\":\"2020-07-31T06:40:00.933270Z\",\"access_token\":\"{{authentication_token}}\",\"token_type\":\"bearer\",\"username\":\"{{username}}\"}"
+        }]
+    }],
+    "description": "IDMERIT API uses token based access control. A token can be generated using the provided/registered credentials. The test Authenticaton Token will remain valid for limited period of time, and can be used in multiple verification requests during that period.",
+    "event": [
+    {
+        "listen": "prerequest",
+        "script":
+        {
+            "id": "8bf5dfde-e2a5-4ef1-94e3-f3ab5bc822ba",
+            "type": "text/javascript",
+            "exec": [
+                ""
+            ]
+        }
+    },
+    {
+        "listen": "test",
+        "script":
+        {
+            "id": "3793a40a-682c-425d-b621-5f5a1fda5e34",
+            "type": "text/javascript",
+            "exec": [
+                ""
+            ]
+        }
+    }],
+    "protocolProfileBehavior":
+    {}
+}

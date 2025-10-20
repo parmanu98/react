@@ -1,0 +1,244 @@
+<?php
+$config = array(
+	'title' => 'IDMERIT',
+	'collection-type' => 'csv',
+	'collection-json' => 'all-country.postman_collection.json',
+	// 'collection-json' => 'simplekart.postman_collection.json',
+	// 'collection-csv' => 'masterdata-rw-update.csv',
+	'collection-csv' => 'masterdata-rw-update-updated.csv',
+	'collection-authentication' => 'authentication.json',
+	'collection-title' => 'All Countries',
+	// 'title-sidebar' => 'IDMERIT RESTFUL API',
+	'requestTitle' => 'Example Request',
+	'responseTitle' => 'Example Response',
+	'textBeforeCopy' => 'Copy to Clipboard',
+	'textAfterCopy' => 'Copied',
+	'environment' => 'sandbox',
+	'url' => array(
+		'local' => 'http://192.168.1.48/idmV2.1/v2.1/verify',
+		'sandbox' => 'https://sandbox2.idmerit.com/v2.1/verify',
+		'production' => '',
+		'local-auth' => 'http://192.168.1.48/idmV2.1/v2.1/genToken',
+		'sandbox-auth' => 'https://sandbox2.idmerit.com/v2.1/genToken',
+		'production-auth' => '',
+		'countryFlagURL' => 'https://www.countryflags.io/{countryCode}/flat/64.png'
+	),
+	'introLinks' => array(
+		'getting-started' => 'Getting Started',
+		'terms' => 'Terms of access',
+		'codes' => 'HTTP/Error codes'
+	),
+	'itemLinks' => array(
+		'authentication' => array(
+			'type' => 'folder',
+			'label' => 'Authentication',
+			'method' => ''
+		)
+	),
+	'requestLinks' => array(
+		'authentication' => array(
+			'authentication1' => array(
+				'label' => 'Authentication',
+				'method' => 'POST'
+			)
+		)
+	),
+	'default-code-language' => 'curl',
+	'code-languages' => array(
+		array(
+			'value' => 'c-libcurl',
+			'label' => 'C - libcurl',
+			'active' => false
+		),
+		array(
+			'value' => 'c-restsharp',
+			'label' => 'C# - RestSharp',
+			'active' => true
+		),
+		array(
+			'value' => 'curl',
+			'label' => 'cURL',
+			'active' => true
+		),
+		array(
+			'value' => 'go-native',
+			'label' => 'Go - Native',
+			'active' => false
+		),
+		array(
+			'value' => 'http',
+			'label' => 'HTTP',
+			'active' => false
+		),
+		array(
+			'value' => 'java-okhttp',
+			'label' => 'Java - OkHttp',
+			'active' => true
+		),
+		array(
+			'value' => 'java-unirest',
+			'label' => 'Java - Unirest',
+			'active' => false
+		),
+		array(
+			'value' => 'javascript-fetch',
+			'label' => 'JavaScript - Fetch',
+			'active' => false
+		),
+		array(
+			'value' => 'javascript-jquery',
+			'label' => 'JavaScript - jQuery',
+			'active' => false
+		),
+		array(
+			'value' => 'javascript-xhr',
+			'label' => 'JavaScript - XHR',
+			'active' => false
+		),
+		array(
+			'value' => 'nodejs-axios',
+			'label' => 'NodeJs - Axios',
+			'active' => false
+		),
+		array(
+			'value' => 'nodejs-native',
+			'label' => 'NodeJs - Native',
+			'active' => false
+		),
+		array(
+			'value' => 'nodejs-request',
+			'label' => 'NodeJs - Request',
+			'active' => true
+		),
+		array(
+			'value' => 'nodejs-unirest',
+			'label' => 'NodeJs - Unirest',
+			'active' => false
+		),
+		array(
+			'value' => 'objective-c-nsurlsession',
+			'label' => 'Objective-C - NSURLSession',
+			'active' => false
+		),
+		array(
+			'value' => 'ocaml-cohttp',
+			'label' => 'OCaml - Cohttp',
+			'active' => false
+		),
+		array(
+			'value' => 'php-curl',
+			'label' => 'PHP - cURL',
+			'active' => true
+		),
+		array(
+			'value' => 'php-http-request2',
+			'label' => 'PHP - HTTP-Request2',
+			'active' => false
+		),
+		array(
+			'value' => 'php-pecl-http',
+			'label' => 'PHP - pecl-http',
+			'active' => false
+		),
+		array(
+			'value' => 'powershell-restmethod',
+			'label' => 'PowerShell - RestMethod',
+			'active' => false
+		),
+		array(
+			'value' => 'python-http-client',
+			'label' => 'Python - http.client',
+			'active' => false
+		),
+		array(
+			'value' => 'python-requests',
+			'label' => 'Python - Requests',
+			'active' => true
+		),
+		array(
+			'value' => 'ruby-net-http',
+			'label' => 'Ruby - Net::HTTP',
+			'active' => false
+		),
+		array(
+			'value' => 'shell-httpie',
+			'label' => 'Shell - Httpie',
+			'active' => false
+		),
+		array(
+			'value' => 'shell-wget',
+			'label' => 'Shell - wget',
+			'active' => false
+		),
+		array(
+			'value' => 'swift-urlsession',
+			'label' => 'Swift - URLSession',
+			'active' => false
+		)
+	)
+);
+
+$config['description'] = '<p><em>v1.20200507.15    Updated: Thursday 7th May, 2020</em></p>
+<p>Welcome to the Data Zoo IDU® RESTful API. You can use our API to access all of Data Zoo\'s identity verification services.</p>';
+
+if (!empty($config['url']['production'])) {
+	$config['description'] .= '<p><strong>Production:</strong> <a href="' . $config['url']['production'] . '">' . $config['url']['production'] . '</a></p>';
+}
+
+if (!empty($config['url']['sandbox'])) {
+	$config['description'] .= '<p><strong>Test:</strong>       <a href="' . $config['url']['sandbox'] . '">' . $config['url']['sandbox'] . '</a>  (all the examples in this documentation use Test)</p>';
+}
+
+$config['description'] .= '<p>The API is organised around REST. Our API has predictable, resource-oriented URLs, and uses HTTP response codes to indicate API errors. We use built-in HTTP features, such as HTTP authentication and HTTP verbs, which are understood by off-the-shelf HTTP clients. We support cross-origin resource sharing, allowing you to interact securely with our API from a client-side web application (though you should never expose your secret API key in any public website’s client-side code). JSON is returned by all API responses, including errors.</p>
+<p>We have multiple language bindings available (cURL, jQuery, Ruby, Python, Node, PHP, and Go). You can view code examples in the dark area to the right, and you can switch the programming language of the examples with the tabs in the top right.</p>
+<p>The following assumptions have been made and should be considered when submiting a request via this API:</p>
+<ul>
+<li>Only authorised users who have been issued an User Name and Password can access this service</li>
+<li>The authorised users understand their obligations and are familiar with, and have agreed to the <a href="https://www.datazoo.com/privacy-policy/">Data Zoo Privacy Policy and Terms &amp; Conditions</a> as displayed on the website.</li>
+</ul>
+<p><strong>To return to the Data Zoo website, please click <a href="https://www.datazoo.com/">here</a>.</strong></p>
+<h2 id="getting-started">Getting Started</h2>
+<p>If you have any questions or comments, please let us know via our <a href="https://datazoo.freshdesk.com/support/tickets/new">Support Portal</a>.  Alternatively, please search our <a href="https://datazoo.freshdesk.com/support/home">Knowledge Base</a> for answers to FAQ\'s and other general advice.</p>
+<h2 id="terms">Terms of access</h2>
+<h3>Consent</h3>
+<p>There are available data sources that will require consent and can only be accessed where the individual who an enquiry is being made on has consented for the enquiry to be performed.  This consent, either in written or electronic form, is to be stored by you as proof that consent has been obtained and if required could be made available to Data Zoo for audit purposes.</p>
+<h3>Data Sources</h3>
+<p>The data sources provided to you are as provided to Data Zoo from its’ suppliers.  No warranty is provided by Data Zoo for the accuracy of the data, or in the transmission or matching of the data through the API service.</p>
+<h2 id="codes">HTTP/Error codes</h2>
+<h3>System Errors</h3>
+<table>
+<thead>
+<tr>
+<th>Error</th>
+<th style="text-align: center;">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>200 - OK</td>
+<td style="text-align: center;">The request was successful. If you are getting unexpected results, please check any Status or Error messages that have been returned in the response. If you believe there may be a problem, please raise a ticket with our Support team at <a href="https://datazoo.freshdesk.com/support/tickets/new">https://datazoo.freshdesk.com/support/tickets/new</a>.</td>
+</tr>
+<tr>
+<td>400 - Bad Request</td>
+<td style="text-align: center;">The request could not be understood by the server. Please ensure the request is in the appropriate format and all necessary headers have been included.</td>
+</tr>
+<tr>
+<td>403 - Forbidden</td>
+<td style="text-align: center;">The request was valid, but the requestor does not have appropriate permissions. Please ensure your username is correct and your access token is still valid. If your access token has expired, you may need to reauthenticate your credentials to get a new token.</td>
+</tr>
+<tr>
+<td>415 - Unsupported Media Type</td>
+<td style="text-align: center;">The request entity has a media type which the server or resource does not support. For example, the client uploads an image as image/svg+xml, but the server requires that images use a different format.</td>
+</tr>
+<tr>
+<td>500 - Internal Server Error</td>
+<td style="text-align: center;">There was a back-end error when processing the request. Please ensure your request is in the correct format and retry. If you receive this error again, please raise a ticket with our Support team at <a href="https://datazoo.freshdesk.com/support/tickets/new">https://datazoo.freshdesk.com/support/tickets/new</a>.</td>
+</tr>
+<tr>
+<td>522 - Origin Connection Time-out</td>
+<td style="text-align: center;">There was a back-end error when processing the request. Please resubmit the request. If you receive this error again, please raise a ticket with our Support team at <a href="https://datazoo.freshdesk.com/support/tickets/new">https://datazoo.freshdesk.com/support/tickets/new</a>.</td>
+</tr>
+</tbody>
+</table>
+<h3>Data Source Errors</h3>
+<p>For a complete list of our Data Source errors please refer to the "Status &amp; Data Source Errors" table at the bottom of this page.</p>';

@@ -1,0 +1,1465 @@
+{
+	"info": {
+		"_postman_id": "3ff1fb81-e16d-453d-9f7f-f378e7a2c9f7",
+		"name": "All country",
+		"description": "",
+		"schema": "https://schema.getpostman.com/json/collection/v2.0.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "Phillippines",
+			"item": [
+				{
+					"name": "http://192.168.1.23/IDMall/V0.2/verify/",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": {
+								"username": "idmerit",
+								"password": "3f4e5ef5990dadcf1866b611d9f687db",
+								"saveHelperData": true,
+								"showPassword": false
+							}
+						},
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Basic aWRtZXJpdDozZjRlNWVmNTk5MGRhZGNmMTg2NmI2MTFkOWY2ODdkYg=="
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/x-www-form-urlencoded"
+							}
+						],
+						"body": {
+							"mode": "urlencoded",
+							"urlencoded": [
+								{
+									"key": "country_code",
+									"value": "PH",
+									"type": "text"
+								},
+								{
+									"key": "district",
+									"value": "BUHISAN",
+									"type": "text"
+								},
+								{
+									"key": "first_name",
+									"value": "LANIE",
+									"type": "text"
+								},
+								{
+									"key": "last_name",
+									"value": "AVIDA",
+									"type": "text"
+								},
+								{
+									"key": "DOB",
+									"value": "1960-09-25",
+									"type": "text"
+								},
+								{
+									"key": "street",
+									"value": "PROPER REGION 7",
+									"type": "text"
+								},
+								{
+									"key": "province",
+									"value": "CEBU",
+									"type": "text"
+								}
+							]
+						},
+						"url": "http://192.168.1.23/IDMall/V0.2/verify/",
+						"description": "All country common API"
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Saudi Arabia",
+			"item": [
+				{
+					"name": "http://192.168.1.23/IDMall/V0.2/verify/",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": {
+								"username": "idmerit",
+								"password": "3f4e5ef5990dadcf1866b611d9f687db",
+								"saveHelperData": true,
+								"showPassword": false
+							}
+						},
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Basic aWRtZXJpdDozZjRlNWVmNTk5MGRhZGNmMTg2NmI2MTFkOWY2ODdkYg=="
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/x-www-form-urlencoded"
+							}
+						],
+						"body": {
+							"mode": "urlencoded",
+							"urlencoded": [
+								{
+									"key": "country_code",
+									"value": "SA"
+								},
+								{
+									"key": "full_name",
+									"value": "GERALDINE WONG PUI CHING",
+									"disabled": true
+								},
+								{
+									"key": "bairro",
+									"value": "VL RE",
+									"disabled": true
+								},
+								{
+									"key": "city",
+									"value": "SAO PAULO",
+									"disabled": true
+								},
+								{
+									"key": "region",
+									"value": "hong kong",
+									"disabled": true
+								},
+								{
+									"key": "landline",
+									"value": "39282062",
+									"disabled": true
+								},
+								{
+									"key": "mobile",
+									"value": "89583665",
+									"disabled": true
+								},
+								{
+									"key": "email",
+									"value": "mara@promodent.com.br",
+									"disabled": true
+								},
+								{
+									"key": "address",
+									"value": "FLAT F",
+									"disabled": true
+								},
+								{
+									"key": "district",
+									"value": "BUHISAN",
+									"disabled": true
+								},
+								{
+									"key": "first_name",
+									"value": "Saleh"
+								},
+								{
+									"key": "last_name",
+									"value": "Esayi"
+								},
+								{
+									"key": "DOB",
+									"value": "1948-05-10"
+								},
+								{
+									"key": "street",
+									"value": "PROPER REGION 7",
+									"disabled": true
+								},
+								{
+									"key": "province",
+									"value": "CEBU",
+									"disabled": true
+								},
+								{
+									"key": "second_name",
+									"value": "Ahmed",
+									"disabled": true
+								},
+								{
+									"key": "second_name2",
+									"value": "Omar",
+									"disabled": true
+								},
+								{
+									"key": "second_name3",
+									"value": "Kassem",
+									"disabled": true
+								},
+								{
+									"key": "national_id",
+									"value": "1001766896"
+								}
+							]
+						},
+						"url": "http://192.168.1.23/IDMall/V0.2/verify/",
+						"description": "All country common API"
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "France",
+			"item": [
+				{
+					"name": "http://192.168.1.23/IDMall/V0.2/verify/",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": {
+								"password": "3f4e5ef5990dadcf1866b611d9f687db",
+								"username": "idmerit",
+								"saveHelperData": true,
+								"showPassword": false
+							}
+						},
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/x-www-form-urlencoded"
+							}
+						],
+						"body": {
+							"mode": "urlencoded",
+							"urlencoded": [
+								{
+									"key": "country_code",
+									"value": "FR",
+									"type": "text"
+								},
+								{
+									"key": "region",
+									"value": "ALSACE",
+									"type": "text"
+								},
+								{
+									"key": "first_name",
+									"value": "JEREMY",
+									"type": "text"
+								},
+								{
+									"key": "address",
+									"value": "3 RUE DES CEDRES",
+									"type": "text"
+								},
+								{
+									"key": "search_method",
+									"value": "4",
+									"type": "text",
+									"disabled": true
+								},
+								{
+									"key": "city",
+									"value": "STRASBOURG",
+									"type": "text"
+								},
+								{
+									"key": "dateofbirth",
+									"value": "1968-02-00",
+									"type": "text",
+									"disabled": true
+								},
+								{
+									"key": "email",
+									"value": "JEREMY.GROSSON@GMAIL.COM",
+									"type": "text"
+								},
+								{
+									"key": "postal_code",
+									"value": "67200",
+									"type": "text"
+								},
+								{
+									"key": "last_name",
+									"value": "GROSSON",
+									"type": "text"
+								}
+							]
+						},
+						"url": "http://192.168.1.23/IDMall/V0.2/verify/"
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Netherlands",
+			"item": [
+				{
+					"name": "http://192.168.1.23/IDMall/V0.2/verify/",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": {
+								"username": "idmerit",
+								"password": "3f4e5ef5990dadcf1866b611d9f687db",
+								"saveHelperData": true,
+								"showPassword": false
+							}
+						},
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Basic aWRtZXJpdDozZjRlNWVmNTk5MGRhZGNmMTg2NmI2MTFkOWY2ODdkYg=="
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/x-www-form-urlencoded"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "country_code",
+									"value": "NL",
+									"type": "text"
+								},
+								{
+									"key": "initials",
+									"value": "P",
+									"type": "text"
+								},
+								{
+									"key": "middle_name",
+									"value": "van",
+									"type": "text"
+								},
+								{
+									"key": "last_name",
+									"value": "kooten",
+									"type": "text"
+								},
+								{
+									"key": "gender",
+									"value": "M",
+									"type": "text"
+								},
+								{
+									"key": "DOB",
+									"value": "1971-03-02",
+									"type": "text"
+								},
+								{
+									"key": "street",
+									"value": "Drachmeweg",
+									"type": "text"
+								},
+								{
+									"key": "house_number",
+									"value": "141",
+									"type": "text"
+								},
+								{
+									"key": "postal_code",
+									"value": "2153PA",
+									"type": "text"
+								},
+								{
+									"key": "city",
+									"value": "Nieuw-Vennep",
+									"type": "text"
+								},
+								{
+									"key": "phone_number",
+									"value": "0888357000",
+									"type": "text"
+								},
+								{
+									"key": "mobile_number",
+									"value": "643122940",
+									"type": "text"
+								},
+								{
+									"key": "email",
+									"value": "peter@cddn.nl",
+									"type": "text"
+								}
+							]
+						},
+						"url": "http://192.168.1.23/IDMall/V0.2/verify/",
+						"description": "All country common API"
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Malaysia",
+			"item": [
+				{
+					"name": "http://192.168.1.23/IDMall/V0.2/verify/",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": {
+								"password": "3f4e5ef5990dadcf1866b611d9f687db",
+								"username": "idmerit",
+								"saveHelperData": true,
+								"showPassword": false
+							}
+						},
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/x-www-form-urlencoded"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "country_code",
+									"value": "MY",
+									"type": "text"
+								},
+								{
+									"key": "daerah_mengundi",
+									"value": "PAYA TERATAI",
+									"type": "text"
+								},
+								{
+									"key": "first_name",
+									"value": "NOORIZANI",
+									"type": "text"
+								},
+								{
+									"key": "birth_date",
+									"value": "1977-12-06",
+									"type": "text"
+								},
+								{
+									"key": "lokaliti",
+									"value": "KG KELUAT",
+									"type": "text"
+								},
+								{
+									"key": "full_address",
+									"value": "KAMPUNG KELUAT, TANJONG PAUH",
+									"type": "text"
+								},
+								{
+									"key": "last_name",
+									"value": "MOHAMMAD",
+									"type": "text"
+								},
+								{
+									"key": "middle_name",
+									"value": "BIN",
+									"type": "text"
+								},
+								{
+									"key": "parlimen",
+									"value": "BACHOK",
+									"type": "text"
+								},
+								{
+									"key": "dun",
+									"value": "TAWANG",
+									"type": "text"
+								},
+								{
+									"key": "gender",
+									"value": "Female",
+									"type": "text"
+								}
+							]
+						},
+						"url": "http://192.168.1.23/IDMall/V0.2/verify/"
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "South America",
+			"item": [
+				{
+					"name": "http://192.168.1.23/IDMall/V0.2/verify/",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Basic aWRtZXJpdDozZjRlNWVmNTk5MGRhZGNmMTg2NmI2MTFkOWY2ODdkYg=="
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "country_code",
+									"value": "AR",
+									"type": "text"
+								},
+								{
+									"key": "last_name",
+									"value": "DELGADO",
+									"type": "text"
+								},
+								{
+									"key": "first_name",
+									"value": "JOSE",
+									"type": "text"
+								},
+								{
+									"key": "city",
+									"value": "HONG KONG",
+									"type": "text",
+									"disabled": true
+								},
+								{
+									"key": "state",
+									"value": "HONG KONG",
+									"type": "text",
+									"disabled": true
+								},
+								{
+									"key": "landline",
+									"value": "28121832",
+									"type": "text",
+									"disabled": true
+								},
+								{
+									"key": "mobile",
+									"value": "28129369",
+									"type": "text",
+									"disabled": true
+								},
+								{
+									"key": "email",
+									"value": "mara@promodent.com.br",
+									"type": "text",
+									"disabled": true
+								},
+								{
+									"key": "address",
+									"value": "FLAT B 8/F MONTE VERDE 41 REPULSE BAY ROAD",
+									"type": "text",
+									"disabled": true
+								},
+								{
+									"key": "last_name",
+									"value": "TZOULIS",
+									"type": "text",
+									"disabled": true
+								},
+								{
+									"key": "fathers_name",
+									"value": "IOANNIS",
+									"type": "text",
+									"disabled": true
+								},
+								{
+									"key": "DOB",
+									"value": "1960-07-16",
+									"type": "text"
+								},
+								{
+									"key": "gender",
+									"value": "M",
+									"type": "text"
+								},
+								{
+									"key": "street_number",
+									"value": "173",
+									"type": "text",
+									"disabled": true
+								},
+								{
+									"key": "street",
+									"value": "AGIAS LAVRAS",
+									"type": "text",
+									"disabled": true
+								},
+								{
+									"key": "zip",
+									"value": "13231",
+									"type": "text",
+									"disabled": true
+								},
+								{
+									"key": "family_name",
+									"value": "CHAN",
+									"type": "text"
+								},
+								{
+									"key": "district",
+									"value": "SAN JOSE",
+									"type": "text"
+								},
+								{
+									"key": "doc",
+									"value": "100339724",
+									"type": "text"
+								}
+							]
+						},
+						"url": "http://192.168.1.23/IDMall/V0.2/verify/"
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Austalia",
+			"item": [
+				{
+					"name": "http://192.168.1.23/IDMall/V0.2/verify/",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": {
+								"username": "idmerit",
+								"password": "3f4e5ef5990dadcf1866b611d9f687db",
+								"saveHelperData": true,
+								"showPassword": false
+							}
+						},
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Basic aWRtZXJpdDozZjRlNWVmNTk5MGRhZGNmMTg2NmI2MTFkOWY2ODdkYg==",
+								"disabled": true
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"disabled": true
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "country_code",
+									"value": "AU",
+									"type": "text"
+								},
+								{
+									"key": "first_name",
+									"value": "Saumil",
+									"type": "text"
+								},
+								{
+									"key": "middle_name",
+									"value": "",
+									"type": "text",
+									"disabled": true
+								},
+								{
+									"key": "last_name",
+									"value": "Jhaveri",
+									"type": "text"
+								},
+								{
+									"key": "street",
+									"value": "1 Wari Street",
+									"type": "text"
+								},
+								{
+									"key": "suburb",
+									"value": "Pemulwuy",
+									"type": "text"
+								},
+								{
+									"key": "state",
+									"value": "NSW",
+									"type": "text"
+								},
+								{
+									"key": "postal_code",
+									"value": "2145",
+									"type": "text"
+								},
+								{
+									"key": "suburb_state_postcode",
+									"value": "",
+									"type": "text",
+									"disabled": true
+								}
+							]
+						},
+						"url": "http://192.168.1.23/IDMall/V0.2/verify/",
+						"description": "All country common API"
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Spain",
+			"item": [
+				{
+					"name": "http://192.168.1.23/IDMall/V0.2/verify/",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": {
+								"password": "3f4e5ef5990dadcf1866b611d9f687db",
+								"username": "idmerit",
+								"saveHelperData": true,
+								"showPassword": false
+							}
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "country_code",
+									"value": "ES",
+									"type": "text"
+								},
+								{
+									"key": "first_name",
+									"value": "José",
+									"description": "First Name*",
+									"type": "text"
+								},
+								{
+									"key": "last_name",
+									"value": "Sánchez",
+									"type": "text"
+								},
+								{
+									"key": "street_number",
+									"value": "57",
+									"type": "text"
+								},
+								{
+									"key": "street",
+									"value": "Nuria",
+									"description": "Street*",
+									"type": "text"
+								},
+								{
+									"key": "postal_code",
+									"value": "28043",
+									"type": "text"
+								},
+								{
+									"key": "city",
+									"value": "Madrid",
+									"type": "text"
+								},
+								{
+									"key": "state",
+									"value": "Madrid",
+									"type": "text"
+								},
+								{
+									"key": "mobile",
+									"value": "910000001",
+									"type": "text"
+								},
+								{
+									"key": "national_id",
+									"value": "12345678A",
+									"type": "text"
+								},
+								{
+									"key": "gender",
+									"value": "male",
+									"type": "text"
+								}
+							]
+						},
+						"url": "http://192.168.1.23/IDMall/V0.2/verify/"
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Germany",
+			"item": [
+				{
+					"name": "http://192.168.1.23/IDM/API-V1/germany/verify/",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": {
+								"password": "e10adc3949ba59abbe56e057f20f883e",
+								"username": "germany_user",
+								"saveHelperData": true,
+								"showPassword": false
+							}
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "first_name",
+									"value": "frank",
+									"type": "text"
+								},
+								{
+									"key": "last_name",
+									"value": "",
+									"type": "text"
+								},
+								{
+									"key": "second_name",
+									"value": "taha",
+									"type": "text"
+								},
+								{
+									"key": "DOB",
+									"value": "",
+									"type": "text"
+								},
+								{
+									"key": "street",
+									"value": "theresiewnweg",
+									"type": "text"
+								},
+								{
+									"key": "city",
+									"value": "guetersloh",
+									"type": "text"
+								},
+								{
+									"key": "district",
+									"value": "",
+									"type": "text"
+								},
+								{
+									"key": "province",
+									"value": "33335",
+									"type": "text"
+								},
+								{
+									"key": "postal_code",
+									"value": "",
+									"type": "text"
+								},
+								{
+									"key": "phone_number",
+									"value": "",
+									"type": "text"
+								},
+								{
+									"key": "id_number",
+									"value": "",
+									"type": "text"
+								}
+							]
+						},
+						"url": "http://192.168.1.23/IDM/API-V1/germany/verify/"
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Hongkong",
+			"item": [
+				{
+					"name": "http://192.168.1.23/IDMall/V0.2/verify/",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": {
+								"password": "3f4e5ef5990dadcf1866b611d9f687db",
+								"username": "idmerit",
+								"saveHelperData": true,
+								"showPassword": false
+							}
+						},
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Basic aG9uZ2tvbmdfdXNlcjo0MzQzMGY0ZDM1MTM4OGY4ZTYwMDU2OWE5MmI0NmNlNw=="
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "full_name",
+									"value": "GERALDINE WONG PUI CHING",
+									"type": "text",
+									"disabled": true
+								},
+								{
+									"key": "region",
+									"value": "hong kong",
+									"type": "text"
+								},
+								{
+									"key": "search_method",
+									"value": "4",
+									"type": "text"
+								},
+								{
+									"key": "full_name",
+									"value": "YUENs",
+									"type": "text"
+								},
+								{
+									"key": "address",
+									"value": "FLAT F",
+									"type": "text"
+								},
+								{
+									"key": "district",
+									"value": "WAN",
+									"type": "text"
+								},
+								{
+									"key": "mobile_number",
+									"value": "",
+									"type": "text"
+								},
+								{
+									"key": "phone_number",
+									"value": "",
+									"type": "text"
+								},
+								{
+									"key": "country_code",
+									"value": "HK",
+									"type": "text"
+								}
+							]
+						},
+						"url": "http://192.168.1.23/IDMall/V0.2/verify/"
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Mexico",
+			"item": [
+				{
+					"name": "http://192.168.1.23/IDM/API-V1/mexico/verify/",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": {
+								"password": "3f4e5ef5990dadcf1866b611d9f687db",
+								"username": "idmerit",
+								"saveHelperData": true,
+								"showPassword": false
+							}
+						},
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"disabled": true
+							},
+							{
+								"key": "Authorization",
+								"value": "Basic bWV4aWNvX3VzZXI6MWE1ODk4Mjg3ZWFhYzdiYTZmNmFlODk1MmY2ZTNkNTg="
+							}
+						],
+						"body": {
+							"mode": "urlencoded",
+							"urlencoded": [
+								{
+									"key": "name",
+									"value": "ARMANDO CHRISTIAN",
+									"type": "text"
+								},
+								{
+									"key": "father_last_name",
+									"value": "HERNANDEZ",
+									"type": "text"
+								},
+								{
+									"key": "zip_code",
+									"value": "20263",
+									"type": "text"
+								},
+								{
+									"key": "city",
+									"value": "AGUASCALIENTES",
+									"type": "text"
+								},
+								{
+									"key": "DOB",
+									"value": "1992-10-28",
+									"type": "text"
+								},
+								{
+									"key": "gb_reference",
+									"value": "GAHM890816Q32",
+									"type": "text"
+								},
+								{
+									"key": "mother_last_name",
+									"value": "GARCIA",
+									"type": "text"
+								},
+								{
+									"key": "street",
+									"value": "JOSE J HERRERA, FRACC SOLIDARIDAD III",
+									"type": "text"
+								},
+								{
+									"key": "house_number",
+									"value": "105",
+									"type": "text"
+								},
+								{
+									"key": "state",
+									"value": "AGS",
+									"type": "text"
+								},
+								{
+									"key": "country_code",
+									"value": "MX",
+									"type": "text"
+								}
+							]
+						},
+						"url": "http://192.168.1.23/IDMall/V0.2/verify/",
+						"description": "SOap API integration "
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Middle east",
+			"item": [
+				{
+					"name": "SA",
+					"item": [
+						{
+							"name": "http://192.168.1.23/IDMall/V0.2/verify/",
+							"request": {
+								"auth": {
+									"type": "basic",
+									"basic": {
+										"username": "idmerit",
+										"password": "3f4e5ef5990dadcf1866b611d9f687db",
+										"saveHelperData": true,
+										"showPassword": false
+									}
+								},
+								"method": "POST",
+								"header": [
+									{
+										"key": "Authorization",
+										"value": "Basic aWRtZXJpdDozZjRlNWVmNTk5MGRhZGNmMTg2NmI2MTFkOWY2ODdkYg=="
+									},
+									{
+										"key": "Content-Type",
+										"value": "application/x-www-form-urlencoded"
+									}
+								],
+								"body": {
+									"mode": "urlencoded",
+									"urlencoded": [
+										{
+											"key": "country_code",
+											"value": "SA",
+											"type": "text"
+										},
+										{
+											"key": "first_name",
+											"value": "Saleh",
+											"type": "text"
+										},
+										{
+											"key": "last_name",
+											"value": "Esayi",
+											"type": "text"
+										},
+										{
+											"key": "DOB",
+											"value": "1948-05-10",
+											"type": "text"
+										},
+										{
+											"key": "street",
+											"value": "PROPER REGION 7",
+											"type": "text"
+										},
+										{
+											"key": "province",
+											"value": "CEBU",
+											"type": "text"
+										},
+										{
+											"key": "second_name",
+											"value": "Ahmed",
+											"type": "text",
+											"disabled": true
+										},
+										{
+											"key": "national_id",
+											"value": "1001766896",
+											"type": "text"
+										}
+									]
+								},
+								"url": "http://192.168.1.23/IDMall/V0.2/verify/",
+								"description": "All country common API"
+							},
+							"response": []
+						}
+					],
+					"_postman_isSubFolder": true
+				}
+			]
+		},
+		{
+			"name": "Norway",
+			"item": [
+				{
+					"name": "http://192.168.1.23/IDM/norway-sandbox/verify/",
+					"request": {
+						"auth": {
+							"type": "basic",
+							"basic": {
+								"password": "3f4e5ef5990dadcf1866b611d9f687db",
+								"username": "idmerit",
+								"saveHelperData": true,
+								"showPassword": false
+							}
+						},
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Basic bm9yd2F5X3VzZXI6OTU2NjVkMjU1ZmM2MjQ1MGVmZmJhODA3NzgyYmM0MTA="
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/x-www-form-urlencoded",
+								"disabled": true
+							},
+							{
+								"key": "",
+								"value": ""
+							}
+						],
+						"body": {
+							"mode": "urlencoded",
+							"urlencoded": [
+								{
+									"key": "first_name",
+									"value": "Anna",
+									"type": "text"
+								},
+								{
+									"key": "last_name",
+									"value": "Åsland",
+									"type": "text"
+								},
+								{
+									"key": "zip_code",
+									"value": "4735",
+									"type": "text"
+								},
+								{
+									"key": "city",
+									"value": "EVJE",
+									"type": "text"
+								},
+								{
+									"key": "unique_id",
+									"value": "4459551",
+									"type": "text",
+									"disabled": true
+								},
+								{
+									"key": "DOB",
+									"value": "1926-03-26",
+									"type": "text"
+								},
+								{
+									"key": "address",
+									"value": "Allmannavegen 3, 4735 EVJE",
+									"type": "text"
+								},
+								{
+									"key": "country_code",
+									"value": "NO",
+									"type": "text"
+								}
+							]
+						},
+						"url": "http://192.168.1.23/IDMall/V0.2/verify/"
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "http://192.168.1.23/IDMall/V0.2/verify/",
+			"request": {
+				"auth": {
+					"type": "basic",
+					"basic": {
+						"username": "idmerit",
+						"password": "3f4e5ef5990dadcf1866b611d9f687db",
+						"saveHelperData": true,
+						"showPassword": false
+					}
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Basic aWRtZXJpdDozZjRlNWVmNTk5MGRhZGNmMTg2NmI2MTFkOWY2ODdkYg=="
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"disabled": true
+					}
+				],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "country_code",
+							"value": "PH",
+							"type": "text"
+						},
+						{
+							"key": "full_name",
+							"value": "GERALDINE WONG PUI CHING",
+							"type": "text",
+							"disabled": true
+						},
+						{
+							"key": "bairro",
+							"value": "VL RE",
+							"type": "text",
+							"disabled": true
+						},
+						{
+							"key": "city",
+							"value": "SAO PAULO",
+							"type": "text",
+							"disabled": true
+						},
+						{
+							"key": "region",
+							"value": "hong kong",
+							"type": "text",
+							"disabled": true
+						},
+						{
+							"key": "landline",
+							"value": "39282062",
+							"type": "text",
+							"disabled": true
+						},
+						{
+							"key": "mobile",
+							"value": "89583665",
+							"type": "text",
+							"disabled": true
+						},
+						{
+							"key": "email",
+							"value": "mara@promodent.com.br",
+							"type": "text",
+							"disabled": true
+						},
+						{
+							"key": "address",
+							"value": "FLAT F",
+							"type": "text",
+							"disabled": true
+						},
+						{
+							"key": "district",
+							"value": "BUHISAN",
+							"type": "text"
+						},
+						{
+							"key": "first_name",
+							"value": "LANIE",
+							"type": "text"
+						},
+						{
+							"key": "last_name",
+							"value": "AVIDA",
+							"type": "text"
+						},
+						{
+							"key": "DOB",
+							"value": "09-25-1960",
+							"type": "text"
+						},
+						{
+							"key": "street",
+							"value": "PROPER REGION 7",
+							"type": "text"
+						},
+						{
+							"key": "province",
+							"value": "CEBU",
+							"type": "text"
+						}
+					]
+				},
+				"url": "http://192.168.1.23/IDMall/V0.2/verify/",
+				"description": "All country common API"
+			},
+			"response": []
+		},
+		{
+			"name": "http://192.168.1.23/IDMall/V0.2/verify/",
+			"request": {
+				"auth": {
+					"type": "basic",
+					"basic": {
+						"password": "3f4e5ef5990dadcf1866b611d9f687db",
+						"username": "idmerit",
+						"saveHelperData": true,
+						"showPassword": false
+					}
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Basic aWRtZXJpdDozZjRlNWVmNTk5MGRhZGNmMTg2NmI2MTFkOWY2ODdkYg=="
+					}
+				],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "country_code",
+							"value": "CR",
+							"type": "text"
+						},
+						{
+							"key": "last_name",
+							"value": "DELGADO",
+							"type": "text"
+						},
+						{
+							"key": "first_name",
+							"value": "JOSE",
+							"type": "text"
+						},
+						{
+							"key": "city",
+							"value": "HONG KONG",
+							"type": "text",
+							"disabled": true
+						},
+						{
+							"key": "state",
+							"value": "HONG KONG",
+							"type": "text",
+							"disabled": true
+						},
+						{
+							"key": "landline",
+							"value": "28121832",
+							"type": "text",
+							"disabled": true
+						},
+						{
+							"key": "mobile",
+							"value": "28129369",
+							"type": "text",
+							"disabled": true
+						},
+						{
+							"key": "email",
+							"value": "mara@promodent.com.br",
+							"type": "text",
+							"disabled": true
+						},
+						{
+							"key": "address",
+							"value": "FLAT B 8/F MONTE VERDE 41 REPULSE BAY ROAD",
+							"type": "text",
+							"disabled": true
+						},
+						{
+							"key": "last_name",
+							"value": "TZOULIS",
+							"type": "text",
+							"disabled": true
+						},
+						{
+							"key": "fathers_name",
+							"value": "IOANNIS",
+							"type": "text",
+							"disabled": true
+						},
+						{
+							"key": "DOB",
+							"value": "1960-07-16",
+							"type": "text"
+						},
+						{
+							"key": "gender",
+							"value": "M",
+							"type": "text"
+						},
+						{
+							"key": "street_number",
+							"value": "173",
+							"type": "text",
+							"disabled": true
+						},
+						{
+							"key": "street",
+							"value": "AGIAS LAVRAS",
+							"type": "text",
+							"disabled": true
+						},
+						{
+							"key": "zip",
+							"value": "13231",
+							"type": "text",
+							"disabled": true
+						},
+						{
+							"key": "family_name",
+							"value": "CHAN",
+							"type": "text"
+						},
+						{
+							"key": "district",
+							"value": "SAN JOSE",
+							"type": "text"
+						},
+						{
+							"key": "doc",
+							"value": "100339724",
+							"type": "text"
+						}
+					]
+				},
+				"url": "http://192.168.1.23/IDMall/V0.2/verify/",
+				"description": "All country common API"
+			},
+			"response": []
+		}
+	]
+}
